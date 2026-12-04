@@ -1,0 +1,4 @@
+## 1.1.5 (32)
+Apabila anda mengesan tempo dengan mikrofon, graf kini memaparkan bunyi bagi tiga saat terakhir.
+Dalam pustaka, anda boleh melihat perubahan pada peranti ini yang belum dihantar ke awan.
+Panduan baharu menerangkan cara perubahan dihantar antara peranti anda dan cara memilih versi yang ingin disimpan jika berlaku konflik.

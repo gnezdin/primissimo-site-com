@@ -1,0 +1,4 @@
+## 1.1.5 (32)
+Lors de la détection du tempo au micro, un graphique affiche désormais les trois dernières secondes de son.
+Dans la bibliothèque, vous pouvez voir quelles modifications de cet appareil n’ont pas encore été envoyées vers le cloud.
+Un nouveau guide explique comment les modifications sont transmises entre vos appareils et comment choisir la version à conserver en cas de conflit.

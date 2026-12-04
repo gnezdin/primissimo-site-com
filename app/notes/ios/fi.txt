@@ -1,0 +1,4 @@
+## 1.1.5 (32)
+Kun määrität tempon mikrofonilla, kuvaaja näyttää nyt kolmen viime sekunnin äänen.
+Kirjastosta näet, mitä tämän laitteen muutoksia ei ole vielä lähetetty pilveen.
+Uusi opas näyttää, miten muutokset siirtyvät laitteidesi välillä ja miten valitset säilytettävän version ristiriitatilanteessa.

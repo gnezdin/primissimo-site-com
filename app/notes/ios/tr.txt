@@ -1,0 +1,4 @@
+## 1.1.5 (32)
+Mikrofonla tempo belirlerken artık son üç saniyedeki sesi bir grafikte görebilirsiniz.
+Bu cihazda yaptığınız değişikliklerden hangilerinin henüz buluta gönderilmediğini arşivde görebilirsiniz.
+Yeni kılavuz, değişikliklerin cihazlarınız arasında nasıl iletildiğini ve çakışma durumunda hangi sürümü saklayacağınızı nasıl seçeceğinizi gösterir.

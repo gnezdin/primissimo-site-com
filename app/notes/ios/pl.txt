@@ -1,0 +1,4 @@
+## 1.1.5 (32)
+Podczas wykrywania tempa za pomocą mikrofonu wykres pokazuje teraz dźwięk z ostatnich trzech sekund.
+W bibliotece możesz sprawdzić, które zmiany z tego urządzenia nie zostały jeszcze wysłane do chmury.
+Nowy przewodnik wyjaśnia, jak zmiany są przesyłane między Twoimi urządzeniami i jak wybrać wersję do zachowania w razie konfliktu.

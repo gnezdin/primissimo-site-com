@@ -1,0 +1,4 @@
+## 1.1.5 (32)
+Quando rilevi il tempo con il microfono, un grafico mostra gli ultimi tre secondi di audio.
+Nella libreria puoi vedere quali modifiche apportate su questo dispositivo non sono ancora state inviate al cloud.
+Una nuova guida spiega come vengono trasmesse le modifiche tra i tuoi dispositivi e come scegliere quale versione mantenere in caso di conflitto.

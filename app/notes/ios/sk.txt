@@ -1,0 +1,4 @@
+## 1.1.5 (32)
+Pri zisťovaní tempa mikrofónom teraz graf zobrazuje posledné tri sekundy zvuku.
+V knižnici uvidíte, ktoré zmeny z tohto zariadenia ešte neboli odoslané do cloudu.
+Nový sprievodca ukazuje, ako sa zmeny prenášajú medzi vašimi zariadeniami a ako si pri konflikte vybrať verziu, ktorú chcete zachovať.

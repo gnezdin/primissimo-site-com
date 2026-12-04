@@ -1,0 +1,2 @@
+## 1.1.5 (32)
+Mikrofonla tempi müəyyən edərkən son üç saniyənin səs qrafiki göstərilir. Kitabxanada buluda hələ göndərilməmiş dəyişiklikləri görə bilərsiniz. Yeni bələdçi cihazlar arasında sinxronizasiyanı və ziddiyyət olduqda versiyanın seçilməsini izah edir.

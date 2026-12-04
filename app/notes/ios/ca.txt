@@ -1,0 +1,4 @@
+## 1.1.5 (32)
+Quan detectes el tempo amb el micròfon, un gràfic mostra els últims tres segons de so.
+A la biblioteca pots veure quins canvis d’aquest dispositiu encara no s’han enviat al núvol.
+Una guia nova explica com es transmeten els canvis entre els teus dispositius i com triar quina versió vols conservar si hi ha un conflicte.

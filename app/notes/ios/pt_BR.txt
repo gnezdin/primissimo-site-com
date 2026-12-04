@@ -1,0 +1,4 @@
+## 1.1.5 (32)
+Ao detectar o andamento com o microfone, um gráfico agora mostra os últimos três segundos de som.
+Na biblioteca, você pode ver quais alterações neste dispositivo ainda não foram enviadas para a nuvem.
+Um novo guia mostra como as alterações são transmitidas entre seus dispositivos e como escolher qual versão manter em caso de conflito.

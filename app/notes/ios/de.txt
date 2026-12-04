@@ -1,0 +1,4 @@
+## 1.1.5 (32)
+Bei der Tempoermittlung über das Mikrofon zeigt eine Kurve jetzt die letzten drei Sekunden des Audiosignals.
+In der Bibliothek sehen Sie, welche Änderungen auf diesem Gerät noch nicht in die Cloud übertragen wurden.
+Eine neue Anleitung zeigt, wie Änderungen zwischen Ihren Geräten übertragen werden und wie Sie bei einem Konflikt die gewünschte Version auswählen.

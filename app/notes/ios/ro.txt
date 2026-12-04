@@ -1,0 +1,4 @@
+## 1.1.5 (32)
+Când determini tempoul cu microfonul, un grafic afișează acum ultimele trei secunde de sunet.
+În bibliotecă poți vedea ce modificări de pe acest dispozitiv nu au fost încă trimise în cloud.
+Un ghid nou arată cum se transmit modificările între dispozitivele tale și cum alegi ce versiune păstrezi în caz de conflict.

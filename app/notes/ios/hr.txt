@@ -1,0 +1,4 @@
+## 1.1.5 (32)
+Pri određivanju tempa mikrofonom graf sada prikazuje posljednje tri sekunde zvuka.
+U biblioteci možete vidjeti koje izmjene s ovog uređaja još nisu poslane u oblak.
+Novi vodič pokazuje kako se izmjene prenose između vaših uređaja i kako odabrati koju verziju zadržati ako dođe do sukoba.

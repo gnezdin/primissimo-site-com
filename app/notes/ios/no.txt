@@ -1,0 +1,4 @@
+## 1.1.5 (32)
+Når du finner tempoet med mikrofonen, viser en graf nå de siste tre sekundene med lyd.
+I biblioteket kan du se hvilke endringer på denne enheten som ennå ikke er sendt til skyen.
+En ny veiledning viser hvordan endringer overføres mellom enhetene dine, og hvordan du velger hvilken versjon du vil beholde ved en konflikt.
