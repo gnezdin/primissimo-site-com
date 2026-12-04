@@ -1,0 +1,7 @@
+## 1.1.5 (32)
+Pri zaznavanju tempa z mikrofonom graf zdaj prikazuje zadnje tri sekunde zvoka.
+V knjižnici lahko vidite, katere spremembe v tej napravi še niso bile poslane v oblak.
+Nov vodnik pojasnjuje, kako se spremembe prenašajo med vašimi napravami in kako ob sporu izberete različico, ki jo želite obdržati.
+
+## 1.1.2 (29)
+Jasnejša oznaka aktivne setliste. Preurejene nastavitve z ločenim razdelkom Metronom. Izbirni vizualni poudarki dob in prikaz delitev dob, privzeto izklopljeni. Jasnejše upravljanje ritma in izboljšana besedila vmesnika.

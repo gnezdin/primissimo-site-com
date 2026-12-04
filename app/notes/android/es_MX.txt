@@ -1,0 +1,7 @@
+## 1.1.5 (32)
+Al detectar el tempo con el micrófono, ahora se muestra un gráfico con los últimos tres segundos de sonido.
+En la biblioteca puedes ver qué cambios de este dispositivo aún no se han enviado a la nube.
+Una nueva guía explica cómo se transfieren los cambios entre tus dispositivos y cómo elegir qué versión conservar si hay un conflicto.
+
+## 1.1.2 (29)
+Una marca más clara para la lista de temas activa. Ajustes reorganizados con una sección de Metrónomo propia. Acentos visuales de los pulsos e indicadores de subdivisión opcionales, desactivados por defecto. Controles de ritmo más claros y textos de interfaz mejorados.

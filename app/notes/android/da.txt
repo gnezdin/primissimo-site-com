@@ -1,0 +1,7 @@
+## 1.1.5 (32)
+Når du finder tempoet med mikrofonen, viser en graf nu de seneste tre sekunders lyd.
+I biblioteket kan du se, hvilke ændringer på denne enhed der endnu ikke er sendt til skyen.
+En ny vejledning viser, hvordan ændringer overføres mellem dine enheder, og hvordan du vælger, hvilken version du vil beholde ved en konflikt.
+
+## 1.1.2 (29)
+Tydeligere markering af den aktive sætliste. Omorganiserede indstillinger med et særskilt afsnit til metronomen. Valgfrie visuelle slagaccenter og indikatorer for underdeling, slået fra som standard. Tydeligere rytmebetjening og forbedrede grænsefladetekster.

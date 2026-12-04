@@ -1,0 +1,7 @@
+## 1.1.5 (32)
+Khi dò nhịp độ bằng micrô, biểu đồ giờ đây hiển thị âm thanh của ba giây gần nhất.
+Trong thư viện, bạn có thể xem những chỉnh sửa trên thiết bị này chưa được gửi lên đám mây.
+Hướng dẫn mới giải thích cách các chỉnh sửa được chuyển giữa các thiết bị của bạn và cách chọn phiên bản muốn giữ khi có xung đột.
+
+## 1.1.2 (29)
+Dấu đánh dấu danh sách diễn đang hoạt động rõ hơn. Sắp xếp lại cài đặt với mục Máy đếm nhịp riêng. Nhấn phách bằng hình ảnh và chỉ báo chia nhỏ phách là tùy chọn, mặc định tắt. Điều khiển tiết tấu rõ ràng hơn và cải thiện văn bản giao diện.

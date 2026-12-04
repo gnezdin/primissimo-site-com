@@ -1,0 +1,7 @@
+## 1.1.5 (32)
+When you find the tempo with the microphone, a graph now shows the last three seconds of sound.
+In the library, you can see which edits on this device haven’t been sent to the cloud yet.
+A new guide shows how edits travel between your devices and how to choose which version to keep when they conflict.
+
+## 1.1.2 (29)
+A clearer marker for the active setlist. Reorganized settings with a dedicated Metronome section. Optional visual beat accents and subdivision indicators, off by default. Clearer rhythm controls and improved interface text.

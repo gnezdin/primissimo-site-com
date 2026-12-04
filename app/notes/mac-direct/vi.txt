@@ -1,2 +1,7 @@
+## 1.1.5 (32)
+Khi dò nhịp độ bằng micrô, biểu đồ giờ đây hiển thị âm thanh của ba giây gần nhất.
+Trong thư viện, bạn có thể xem những chỉnh sửa trên thiết bị này chưa được gửi lên đám mây.
+Hướng dẫn mới giải thích cách các chỉnh sửa được chuyển giữa các thiết bị của bạn và cách chọn phiên bản muốn giữ khi có xung đột.
+
 ## 1.1.0 (23)
 Search across your setlists and songs. Choose which side of the stage screen the play buttons sit on, and see the next song highlighted as the set moves on. A short guided tour on first launch, one “+” button for everything you add to a note, a recording level meter in decibels and louder recordings after Stop. Sheet music with your markings exports the same way on every device. Fixes and clearer translations.

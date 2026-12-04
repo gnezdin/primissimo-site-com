@@ -1,2 +1,7 @@
+## 1.1.5 (32)
+A tempó mikrofonos meghatározásakor egy grafikon mutatja az utolsó három másodperc hangját.
+A könyvtárban megnézheti, mely módosításokat nem küldte még el az eszköz a felhőbe.
+Egy új útmutató bemutatja, hogyan kerülnek át a módosítások az eszközei között, és ütközés esetén hogyan választhatja ki a megtartandó változatot.
+
 ## 1.1.0 (23)
 Search across your setlists and songs. Choose which side of the stage screen the play buttons sit on, and see the next song highlighted as the set moves on. A short guided tour on first launch, one “+” button for everything you add to a note, a recording level meter in decibels and louder recordings after Stop. Sheet music with your markings exports the same way on every device. Fixes and clearer translations.

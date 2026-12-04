@@ -1,0 +1,7 @@
+## 1.1.5 (32)
+Podczas wykrywania tempa za pomocą mikrofonu wykres pokazuje teraz dźwięk z ostatnich trzech sekund.
+W bibliotece możesz sprawdzić, które zmiany z tego urządzenia nie zostały jeszcze wysłane do chmury.
+Nowy przewodnik wyjaśnia, jak zmiany są przesyłane między Twoimi urządzeniami i jak wybrać wersję do zachowania w razie konfliktu.
+
+## 1.1.2 (29)
+Wyraźniejsze oznaczenie aktywnej setlisty. Uporządkowane ustawienia z osobną sekcją Metronom. Opcjonalne wizualne akcenty miar i wskaźniki podziału miary, domyślnie wyłączone. Czytelniejsze sterowanie rytmem i poprawione teksty interfejsu.

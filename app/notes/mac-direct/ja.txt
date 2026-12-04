@@ -1,2 +1,7 @@
+## 1.1.5 (32)
+マイクでテンポを検出するときに、直近3秒間の音がグラフで表示されるようになりました。
+このデバイスで行った変更のうち、まだクラウドに送信されていないものをライブラリで確認できます。
+新しいガイドでは、自分のデバイス間で変更がどのように同期されるか、変更が競合した場合にどの版を残すかを選ぶ方法を紹介します。
+
 ## 1.1.0 (23)
 Search across your setlists and songs. Choose which side of the stage screen the play buttons sit on, and see the next song highlighted as the set moves on. A short guided tour on first launch, one “+” button for everything you add to a note, a recording level meter in decibels and louder recordings after Stop. Sheet music with your markings exports the same way on every device. Fixes and clearer translations.

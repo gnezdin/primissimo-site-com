@@ -1,0 +1,5 @@
+## 1.1.5 (32)
+Mikrofonla tempi müəyyən edərkən son üç saniyənin səs qrafiki göstərilir. Kitabxanada buluda hələ göndərilməmiş dəyişiklikləri görə bilərsiniz. Yeni bələdçi cihazlar arasında sinxronizasiyanı və ziddiyyət olduqda versiyanın seçilməsini izah edir.
+
+## 1.1.2 (29)
+Aktiv setlist üçün daha aydın işarə. Parametrlər ayrıca Metronom bölməsi ilə yenidən qruplaşdırılıb. Döyüntü vurğularının və bölünmə göstəricilərinin vizual təsvirini istəyə görə aktivləşdirmək olar; standart olaraq söndürülüb. Ritm idarəetməsi daha aydındır, interfeys mətnləri təkmilləşdirilib.

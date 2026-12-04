@@ -1,2 +1,7 @@
+## 1.1.5 (32)
+使用麦克风检测速度时，现在可以在图表中看到最近三秒的声音变化。
+在资料库中，你可以查看此设备上哪些更改尚未发送到云端。
+新指南介绍了更改如何在你自己的设备之间同步，以及发生冲突时如何选择要保留的版本。
+
 ## 1.1.0 (23)
 Search across your setlists and songs. Choose which side of the stage screen the play buttons sit on, and see the next song highlighted as the set moves on. A short guided tour on first launch, one “+” button for everything you add to a note, a recording level meter in decibels and louder recordings after Stop. Sheet music with your markings exports the same way on every device. Fixes and clearer translations.

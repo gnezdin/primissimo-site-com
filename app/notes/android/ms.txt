@@ -1,0 +1,7 @@
+## 1.1.5 (32)
+Apabila anda mengesan tempo dengan mikrofon, graf kini memaparkan bunyi bagi tiga saat terakhir.
+Dalam pustaka, anda boleh melihat perubahan pada peranti ini yang belum dihantar ke awan.
+Panduan baharu menerangkan cara perubahan dihantar antara peranti anda dan cara memilih versi yang ingin disimpan jika berlaku konflik.
+
+## 1.1.2 (29)
+Penanda yang lebih jelas untuk senarai persembahan aktif. Tetapan disusun semula dengan bahagian Metronom khusus. Aksen visual detik dan penunjuk pembahagian detik pilihan, dimatikan secara lalai. Kawalan ritma yang lebih jelas dan teks antara muka yang ditambah baik.

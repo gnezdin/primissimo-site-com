@@ -1,0 +1,7 @@
+## 1.1.5 (32)
+Bij het bepalen van het tempo met de microfoon toont een grafiek nu de laatste drie seconden geluid.
+In de bibliotheek zie je welke wijzigingen op dit apparaat nog niet naar de cloud zijn verstuurd.
+Een nieuwe gids laat zien hoe wijzigingen tussen je apparaten worden uitgewisseld en hoe je bij een conflict kiest welke versie je wilt behouden.
+
+## 1.1.2 (29)
+Een duidelijkere markering voor de actieve setlijst. Opnieuw ingedeelde instellingen met een apart gedeelte Metronoom. Optionele visuele accenten op tellen en onderverdelingsindicatoren, standaard uitgeschakeld. Duidelijkere ritmebediening en verbeterde interfaceteksten.

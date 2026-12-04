@@ -1,0 +1,5 @@
+## 1.1.5 (32)
+Mikrofonla tempi müəyyən edərkən son üç saniyənin səs qrafiki göstərilir. Kitabxanada buluda hələ göndərilməmiş dəyişiklikləri görə bilərsiniz. Yeni bələdçi cihazlar arasında sinxronizasiyanı və ziddiyyət olduqda versiyanın seçilməsini izah edir.
+
+## 1.1.0 (23)
+Setlistlərinizdə və mahnılarda axtarış. Səhnə ekranında ifa düymələrini solda və ya sağda yerləşdirin; set irəlilədikcə növbəti mahnı vurğulanır. İlk açılışda qısa tanışlıq turu, qeydə əlavə etdiyiniz hər şey üçün bir «+» düyməsi, desibellə səsyazma səviyyəsi göstəricisi və «Stop» düyməsindən sonra daha gur səslənən yazılar. İşarələriniz olan not vərəqləri bütün cihazlarda eyni şəkildə ixrac olunur. Düzəlişlər və daha aydın tərcümələr.

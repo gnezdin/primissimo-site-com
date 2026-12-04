@@ -1,0 +1,7 @@
+## 1.1.5 (32)
+Ao detectar o andamento com o microfone, um gráfico agora mostra os últimos três segundos de som.
+Na biblioteca, você pode ver quais alterações neste dispositivo ainda não foram enviadas para a nuvem.
+Um novo guia mostra como as alterações são transmitidas entre seus dispositivos e como escolher qual versão manter em caso de conflito.
+
+## 1.1.2 (29)
+Marcação mais clara da setlist ativa. Configurações reorganizadas com uma seção dedicada ao Metrônomo. Acentos visuais dos tempos e indicadores de subdivisão opcionais, desativados por padrão. Controles de ritmo mais claros e textos da interface aprimorados.

@@ -1,2 +1,7 @@
+## 1.1.5 (32)
+마이크로 템포를 측정할 때 최근 3초간의 소리가 그래프로 표시됩니다.
+이 기기에서 수정한 내용 중 아직 클라우드에 전송되지 않은 항목을 라이브러리에서 확인할 수 있습니다.
+새 가이드에서 내 기기 간에 수정 내용이 전달되는 방식과 충돌이 발생했을 때 유지할 버전을 선택하는 방법을 알아보세요.
+
 ## 1.1.0 (23)
 Search across your setlists and songs. Choose which side of the stage screen the play buttons sit on, and see the next song highlighted as the set moves on. A short guided tour on first launch, one “+” button for everything you add to a note, a recording level meter in decibels and louder recordings after Stop. Sheet music with your markings exports the same way on every device. Fixes and clearer translations.

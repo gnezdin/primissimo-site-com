@@ -1,0 +1,7 @@
+## 1.1.5 (32)
+Saat mendeteksi tempo dengan mikrofon, grafik kini menampilkan suara dari tiga detik terakhir.
+Di perpustakaan, Anda dapat melihat perubahan pada perangkat ini yang belum terkirim ke cloud.
+Panduan baru menjelaskan cara perubahan dikirim antarperangkat Anda dan cara memilih versi yang ingin disimpan jika terjadi konflik.
+
+## 1.1.2 (29)
+Penanda setlist aktif lebih jelas. Pengaturan ditata ulang dengan bagian Metronom tersendiri. Aksen visual ketukan dan indikator subdivisi opsional, nonaktif secara default. Kontrol ritme lebih jelas dan teks antarmuka diperbaiki.

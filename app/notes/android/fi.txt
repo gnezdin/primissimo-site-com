@@ -1,0 +1,7 @@
+## 1.1.5 (32)
+Kun määrität tempon mikrofonilla, kuvaaja näyttää nyt kolmen viime sekunnin äänen.
+Kirjastosta näet, mitä tämän laitteen muutoksia ei ole vielä lähetetty pilveen.
+Uusi opas näyttää, miten muutokset siirtyvät laitteidesi välillä ja miten valitset säilytettävän version ristiriitatilanteessa.
+
+## 1.1.2 (29)
+Aktiivinen settilista on merkitty selkeämmin. Asetukset on järjestetty uudelleen, ja metronomilla on oma osio. Valinnaiset iskujen visuaaliset korostukset ja alijakojen ilmaisimet ovat oletuksena pois päältä. Selkeämmät rytmisäätimet ja parannetut käyttöliittymätekstit.

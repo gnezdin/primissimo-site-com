@@ -1,0 +1,7 @@
+## 1.1.5 (32)
+Při zjišťování tempa mikrofonem teď graf zobrazuje poslední tři sekundy zvuku.
+V knihovně uvidíte, které změny z tohoto zařízení ještě nebyly odeslány do cloudu.
+Nový průvodce ukazuje, jak se změny přenášejí mezi vašimi zařízeními a jak při konfliktu vybrat verzi, kterou chcete zachovat.
+
+## 1.1.2 (29)
+Výraznější označení aktivního setlistu. Přeuspořádaná nastavení se samostatnou sekcí Metronom. Volitelné vizuální akcenty dob a ukazatele dělení dob, ve výchozím nastavení vypnuté. Přehlednější ovládání rytmu a vylepšené texty rozhraní.

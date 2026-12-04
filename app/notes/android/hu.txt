@@ -1,0 +1,7 @@
+## 1.1.5 (32)
+A tempó mikrofonos meghatározásakor egy grafikon mutatja az utolsó három másodperc hangját.
+A könyvtárban megnézheti, mely módosításokat nem küldte még el az eszköz a felhőbe.
+Egy új útmutató bemutatja, hogyan kerülnek át a módosítások az eszközei között, és ütközés esetén hogyan választhatja ki a megtartandó változatot.
+
+## 1.1.2 (29)
+Az aktív setlist jobban látható jelölést kapott. Átrendezett beállítások külön Metronóm résszel. Választható vizuális ütéshangsúlyok és ütésfelosztás-jelzők, alapértelmezés szerint kikapcsolva. Átláthatóbb ritmusvezérlés és javított felületszövegek.

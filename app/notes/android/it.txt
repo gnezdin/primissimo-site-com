@@ -1,0 +1,7 @@
+## 1.1.5 (32)
+Quando rilevi il tempo con il microfono, un grafico mostra gli ultimi tre secondi di audio.
+Nella libreria puoi vedere quali modifiche apportate su questo dispositivo non sono ancora state inviate al cloud.
+Una nuova guida spiega come vengono trasmesse le modifiche tra i tuoi dispositivi e come scegliere quale versione mantenere in caso di conflitto.
+
+## 1.1.2 (29)
+Un indicatore più chiaro per la scaletta attiva. Impostazioni riorganizzate con una sezione Metronomo dedicata. Accenti visivi dei movimenti e indicatori di suddivisione facoltativi, disattivati per impostazione predefinita. Controlli del ritmo più chiari e testi dell’interfaccia migliorati.

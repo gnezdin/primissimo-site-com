@@ -1,2 +1,7 @@
+## 1.1.5 (32)
+When you find the tempo with the microphone, a graph now shows the last three seconds of sound.
+In the library, you can see which edits on this device haven’t been sent to the cloud yet.
+A new guide shows how edits travel between your devices and how to choose which version to keep when they conflict.
+
 ## 1.1.0 (23)
 Search across your setlists and songs. Choose which side of the stage screen the play buttons sit on, and see the next song highlighted as the set moves on. A short guided tour on first launch, one “+” button for everything you add to a note, a recording level meter in decibels and louder recordings after Stop. Sheet music with your markings exports the same way on every device. Fixes and clearer translations.
