@@ -28,17 +28,14 @@
 <main class="legal">
   <h1>Privacy Policy</h1>
   
-<p><strong>Effective date:</strong> 7 November 2026</p>
+<p><strong>Effective date:</strong> 5 December 2026</p>
 <h2>Short version</h2>
-<p>Primissimo does not have accounts, advertising or tracking of any kind. Your
-setlists, song notes, recordings and photos stay on your device and in the
-folder you choose. Two things can leave your device: a message you decide to
-write to us through the feedback form, and, once a day, a short anonymous
-report about how the app is used. The report carries no identifier and
-nothing you wrote, and you can switch it off in Settings. Besides that, about
-once a day the app asks our website whether a new version or news is
-available; that request carries nothing about you either, and it has its own
-switch.</p>
+<p>Primissimo does not have accounts or advertising. Your setlists, song
+notes, recordings and photos stay on your device and in the folder you
+choose. Two things can leave your device: a message you decide to write to
+us through the feedback form, and, periodically, a short usage report. The
+report contains nothing you wrote, and you can switch it off in Settings.
+The app also checks our website for updates and news.</p>
 <h2>Who is responsible</h2>
 <p>Primissimo is made by an individual developer.
 Contact: nestcaesar@gmail.com.</p>
@@ -94,37 +91,35 @@ address itself is not stored, and the hash cannot be turned back into it.</p>
 app's own folder, and is sent the next time the app starts. It never leaves
 your device before that.</p>
 <h2>Update check and news</h2>
-<p>About once a day (after a failed attempt the app retries hourly while it
-is running) the app requests a small file from our website,
+<p>While in use, the app occasionally requests a small file from our website,
 <code>primissimo.gnezdin.com</code>. The file lists the latest version numbers and the
 conditions under which the author's occasional news may be shown; it
 contains no personal data and nothing about you. When there is something to
-show, the app also downloads the text of the release notes or of the message
-in your interface language; the address of that request reveals the language
-and whether the app came from the App Store or from our website. Nothing
-else is sent. For the file itself, the app sends nothing but the request and
-a “the file has not changed” marker (an ETag) that the server gave it
-earlier. The website is hosted on GitHub Pages, so
-GitHub, like any web server, sees the network address of the connection, as
-when you open the site in a browser; we do not receive GitHub's logs.</p>
-<p>After a successful check, once a day, the app tells our statistics server
-(<code>feedback.gnezdin.com</code>, fallback <code>feedback.gnezdin.ru</code>) that it checked for
-updates today: the platform, the app version and build, where the app came
-from (App Store or our website) and two marks, “first check this week” and
-“this month”, which let us count installations without any identifier. The
-server adds the country from the network address and does not store the
-address. The mark contains no language, no settings and nothing about the
-device; it does not depend on the “Anonymous statistics” switch and stops
-together with the update check.</p>
-<p>You can turn this off at any time: <strong>Settings → About → New versions and
-news</strong>. With the switch off, the app makes no such requests. The “Check for
-updates” button in the same place still works when you press it, and sends
-the same request.</p>
-<h2>Anonymous usage statistics</h2>
-<p>To understand which devices and features matter, the app sends a short
-report to our server at most once a day while it is in use. You can turn
-this off at any time: <strong>Settings → About → Anonymous statistics</strong>. With the
-switch off, nothing is sent.</p>
+show, the app also downloads the text of the release notes or of the
+message in your interface language; the address of that request reveals the
+language and whether the app came from the App Store or from our website.
+Nothing else is sent. For the file itself, the app sends nothing but the
+request and a “the file has not changed” marker (an ETag) that the server
+gave it earlier. The website is hosted on GitHub Pages, so GitHub, like any
+web server, sees the network address of the connection, as when you open
+the site in a browser; we do not receive GitHub's logs.</p>
+<p>After successful checks, the app periodically tells our statistics server
+(<code>feedback.gnezdin.com</code>, fallback <code>feedback.gnezdin.ru</code>) that it checked
+for updates today: the platform, the app version and build, where the app
+came from (App Store or our website) and two marks, “first check this week”
+and “this month”. To count unique installations, we use a random code that
+is not linked to your name or an account. The server adds the country from
+the network address and does not store the address. The mark contains no
+language, no settings and nothing about the device; it does not depend on
+the “Anonymous statistics” switch.</p>
+<p>You can turn off update reminders in Settings. The “Check for updates”
+button in the same place still works when you press it, and sends the same
+request.</p>
+<h2>Usage statistics</h2>
+<p>To understand which devices and features matter, the app periodically sends
+a short report to our server while it is in use. You can turn this off at
+any time: <strong>Settings → About → Anonymous statistics</strong>. With the switch off,
+the usage report is not sent.</p>
 <p>The report contains:</p>
 <ul>
 <li>app version and build, whether it came from a store, and whether Pro
@@ -144,43 +139,38 @@ switch off, nothing is sent.</p>
   of checks, not of folders) — with no names, paths or sizes;</li>
 <li>how many setlist files were not on the device the last time you opened a
   setlist on stage — a single number, with no titles, paths or sizes;</li>
-<li>the month the app was first started, and whether this is the first
-  report of the week and of the month. This is how we count active
-  installations without identifying any of them;</li>
+<li>the installation code used for update checks, the month the app was first
+  started, and whether this is the first report of the week and of the
+  month;</li>
 <li>which update reminder or message from the author was shown (its number or
   short name) and what you chose: go to the update, later, close, or open a
   link in the message.</li>
 </ul>
 <p>The last item is sent as a separate short record when the reminder or
 message is shown and when you choose, through the same channel and with the
-same switch as the daily report. The record contains exactly: the reminder's
-build number or the message's short name, the moment (shown) and the choice
-(go, later, closed or link), the app version and build, the platform, where
-the app came from (App Store or website), and the interface language. It
-contains no text and no identifier. The server adds only the country, from
-the network address of the connection, to these records (no region, city or
-time zone), and does not store the address. If there is no connection, up to
-ten such records wait on your device and are sent later. With the statistics
-switch off, such records are not created at all.</p>
+same switch as the usage report. The record contains exactly: the
+reminder's build number or the message's short name, the moment (shown) and
+the choice (go, later, closed or link), the app version and build, the
+platform, where the app came from (App Store or website), and the interface
+language. It contains no text and no identifier. The server adds only the
+country, from the network address of the connection, to these records (no
+region, city or time zone), and does not store the address. If there is no
+connection, up to ten such records wait on your device and are sent later.
+With the statistics switch off, such records are not created at all.</p>
 <p>When the report arrives, our server adds the country, region, city and time
 zone that Cloudflare derives from the network address of the connection.
 The app never asks for your location and does not use location services.</p>
-<p>The report does <strong>not</strong> contain, and we do not store with it: any
-installation, device or advertising identifier; your IP address or its
-hash; the name of your device; song or setlist titles, file names, folder
-paths, note text, recordings or images. Reports are not linked to each
-other, to a feedback message, or to you, so we cannot tell which reports
-came from the same person.</p>
+<p>The report does <strong>not</strong> contain, and we do not store with it: any hardware
+or advertising identifier; your IP address or its hash; the name of your
+device; song or setlist titles, file names, folder paths, note text,
+recordings or images. Feedback messages use a separate identifier.</p>
 <p>To limit abuse, the server keeps a one-way hash of the sender's IP address
 in a separate counter that is erased every day and is not connected to the
 reports.</p>
 <p>If you are in the European Economic Area or the United Kingdom: we do not
-consider these reports personal data, because they cannot be attributed to
-an identifiable person. To the extent the law treats them as such, the
-legal basis is our legitimate interest in understanding how the app is used
-(Article 6(1)(f) GDPR), and you can object at any time by turning the switch
-off. Because reports carry no identifier, we cannot find, export or delete
-the reports of a particular person.</p>
+consider these reports personal data. To the extent the law treats them as
+such, the legal basis is our legitimate interest in understanding how the
+app is used (Article 6(1)(f) GDPR). You can write to us to object.</p>
 <h2>Rating prompts</h2>
 <p>The app may ask you to rate it using the rating window provided by Apple or
 Google. That window belongs to the store, not to us: we do not learn
@@ -239,9 +229,9 @@ no other recipients, and no data is sold or shared for advertising.</p>
 <li>You can ask us to delete your message and address at any time — see below.</li>
 <li>Weekly backup copies of our server database contain the same data; a
   deleted message disappears from them as older copies are removed.</li>
-<li>Anonymous usage reports, records of shown reminders and messages, and
-  website visit records carry no identifier and are kept indefinitely; the
-  abuse-protection counter for them is erased daily.</li>
+<li>Usage reports, records of shown reminders and messages, and website visit
+  records are kept indefinitely; the abuse-protection counter for them is
+  erased daily.</li>
 </ul>
 <h2>Your rights</h2>
 <p>You can ask us to show you what we hold about you, correct it, delete it,
