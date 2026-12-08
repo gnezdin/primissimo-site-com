@@ -1,3 +1,8 @@
+## 1.2.0 (38)
+Primissimo acceptă acum tehnologia Ableton pentru sincronizarea clicului între membrii formației. Pentru a sincroniza clicul, conectează telefoanele la aceeași rețea Wi-Fi, activează Ableton Link și pornește metronomul. În modul obișnuit, oricine poate schimba tempoul. În noul mod, poți stabili tempoul pentru ceilalți și poți ignora schimbările de tempo făcute de ei.
+
+Dacă boxa intră în repaus în lipsa semnalului și omite primul clic, acum poți activa protecția împotriva acestor întreruperi în setările metronomului.
+
 ## 1.1.5 (32)
 Când determini tempoul cu microfonul, un grafic afișează acum ultimele trei secunde de sunet.
 În bibliotecă poți vedea ce modificări de pe acest dispozitiv nu au fost încă trimise în cloud.

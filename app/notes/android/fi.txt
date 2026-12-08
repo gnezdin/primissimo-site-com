@@ -1,3 +1,8 @@
+## 1.2.0 (38)
+Tahdista klikki yhdistämällä puhelimet samaan Wi-Fi-verkkoon, ottamalla Ableton Link käyttöön ja käynnistämällä metronomi. Tavallisessa tilassa kuka tahansa voi muuttaa tempoa. Uudessa tilassa voit määrätä muiden tempon ilman, että heidän tempomuutoksensa vaikuttavat omaasi.
+
+Jos kaiutin siirtyy lepotilaan ilman signaalia ja ensimmäinen klikki jää kuulumatta, voit nyt ottaa metronomin asetuksissa käyttöön suojauksen tätä vastaan.
+
 ## 1.1.5 (32)
 Kun määrität tempon mikrofonilla, kuvaaja näyttää nyt kolmen viime sekunnin äänen.
 Kirjastosta näet, mitä tämän laitteen muutoksia ei ole vielä lähetetty pilveen.

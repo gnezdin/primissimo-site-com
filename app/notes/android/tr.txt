@@ -1,3 +1,8 @@
+## 1.2.0 (38)
+Metronomları eşzamanlamak için telefonları aynı Wi-Fi ağına bağlayın, Ableton Link’i açın ve metronomu başlatın. Normal modda herkes tempoyu değiştirebilir. Yeni modda diğerlerinin temposunu belirleyebilir ve onların yaptığı tempo değişikliklerini yok sayabilirsiniz.
+
+Hoparlörünüz sinyal almadığında uykuya geçiyor ve ilk vuruş duyulmuyorsa artık metronom ayarlarından buna karşı korumayı açabilirsiniz.
+
 ## 1.1.5 (32)
 Mikrofonla tempo belirlerken artık son üç saniyedeki sesi bir grafikte görebilirsiniz.
 Bu cihazda yaptığınız değişikliklerden hangilerinin henüz buluta gönderilmediğini arşivde görebilirsiniz.

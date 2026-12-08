@@ -1,3 +1,8 @@
+## 1.2.0 (38)
+Primissimo ara incorpora la tecnologia d’Ableton per sincronitzar el clic entre els músics del grup. Per sincronitzar el clic, connecta els telèfons a la mateixa xarxa Wi-Fi, activa l’Ableton Link i engega el metrònom. En el mode habitual, tothom pot canviar el tempo. Amb el nou mode, pots marcar el tempo dels altres sense que els seus canvis afectin el teu.
+
+Si l’altaveu entra en repòs quan no rep senyal i es perd el primer clic, ara pots activar una protecció als ajustos del metrònom.
+
 ## 1.1.5 (32)
 Quan detectes el tempo amb el micròfon, un gràfic mostra els últims tres segons de so.
 A la biblioteca pots veure quins canvis d’aquest dispositiu encara no s’han enviat al núvol.

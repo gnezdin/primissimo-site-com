@@ -1,3 +1,8 @@
+## 1.2.0 (38)
+Primissimo kini mendukung teknologi Ableton untuk menyelaraskan bunyi klik antaranggota band. Untuk menyelaraskan klik, hubungkan ponsel ke jaringan Wi-Fi yang sama, aktifkan Ableton Link, lalu jalankan metronom. Dalam mode biasa, siapa saja dapat mengubah tempo. Dalam mode baru, Anda dapat menentukan tempo untuk anggota lain dan mengabaikan perubahan tempo dari mereka.
+
+Jika speaker masuk ke mode tidur saat tidak ada sinyal sehingga klik pertama tidak terdengar, kini Anda dapat mengaktifkan perlindungan di pengaturan metronom.
+
 ## 1.1.5 (32)
 Saat mendeteksi tempo dengan mikrofon, grafik kini menampilkan suara dari tiga detik terakhir.
 Di perpustakaan, Anda dapat melihat perubahan pada perangkat ini yang belum terkirim ke cloud.

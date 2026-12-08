@@ -1,3 +1,8 @@
+## 1.2.0 (38)
+Koble telefonene til samme wifi, slå på Ableton Link og start metronomen for å synkronisere klikket. I vanlig modus kan alle endre tempoet. I den nye modusen kan du styre tempoet for de andre uten at tempoendringene deres påvirker ditt.
+
+Hvis høyttaleren går i dvale uten signal og hopper over det første klikket, kan du nå slå på beskyttelse mot dette i metronominnstillingene.
+
 ## 1.1.5 (32)
 Når du finner tempoet med mikrofonen, viser en graf nå de siste tre sekundene med lyd.
 I biblioteket kan du se hvilke endringer på denne enheten som ennå ikke er sendt til skyen.

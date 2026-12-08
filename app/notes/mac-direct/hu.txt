@@ -1,3 +1,8 @@
+## 1.2.0 (38)
+A Primissimo mostantól az Ableton technológiájával szinkronizálja a metronómkattogást a zenekar tagjai között. A kattogás szinkronizálásához csatlakoztassátok a készülékeket ugyanahhoz a helyi hálózathoz, kapcsoljátok be az Ableton Linket, és indítsátok el a metronómot. A megszokott módban bárki módosíthatja a tempót. Az új módban te szabhatod meg a többiek tempóját, az ő módosításaik pedig nem hatnak a tiédre.
+
+Ha a hangszóró jel hiányában alvó módba lép, és az első kattanás elvész, a metronóm beállításaiban mostantól bekapcsolhatod az ez elleni védelmet.
+
 ## 1.1.5 (32)
 A tempó mikrofonos meghatározásakor egy grafikon mutatja az utolsó három másodperc hangját.
 A könyvtárban megnézheti, mely módosításokat nem küldte még el az eszköz a felhőbe.

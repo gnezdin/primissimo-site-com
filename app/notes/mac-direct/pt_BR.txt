@@ -1,3 +1,8 @@
+## 1.2.0 (38)
+Agora o Primissimo usa a tecnologia da Ableton para sincronizar o clique entre os integrantes da banda. Para sincronizar o clique, conecte os dispositivos à mesma rede local, ative o Ableton Link e inicie o metrônomo. No modo habitual, qualquer pessoa pode mudar o andamento. No novo modo, você define o andamento para os demais e ignora as mudanças feitas por eles.
+
+Se a caixa de som entra em repouso quando fica sem sinal e corta o primeiro clique, agora você pode ativar uma proteção nos ajustes do metrônomo.
+
 ## 1.1.5 (32)
 Ao detectar o andamento com o microfone, um gráfico agora mostra os últimos três segundos de som.
 Na biblioteca, você pode ver quais alterações neste dispositivo ainda não foram enviadas para a nuvem.

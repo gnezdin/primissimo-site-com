@@ -1,3 +1,8 @@
+## 1.2.0 (38)
+Primissimo kini menyokong teknologi Ableton untuk menyegerakkan bunyi klik antara ahli kumpulan. Untuk menyegerakkan klik, sambungkan peranti ke rangkaian setempat yang sama, hidupkan Ableton Link dan mulakan metronom. Dalam mod biasa, sesiapa sahaja boleh mengubah tempo. Dalam mod baharu, anda boleh menetapkan tempo untuk ahli lain dan mengabaikan perubahan tempo mereka.
+
+Jika pembesar suara memasuki mod tidur apabila tiada isyarat lalu klik pertama tidak kedengaran, kini anda boleh mengaktifkan perlindungan dalam tetapan metronom.
+
 ## 1.1.5 (32)
 Apabila anda mengesan tempo dengan mikrofon, graf kini memaparkan bunyi bagi tiga saat terakhir.
 Dalam pustaka, anda boleh melihat perubahan pada peranti ini yang belum dihantar ke awan.

@@ -1,3 +1,8 @@
+## 1.2.0 (38)
+Metronomu sinxronlaşdırmaq üçün telefonları eyni Wi-Fi şəbəkəsinə qoşun, Ableton Link funksiyasını aktivləşdirin və metronomu başladın. Adi rejimdə hər kəs tempi dəyişə bilər. Yeni rejimdə siz hamı üçün tempi təyin edə bilərsiniz və başqalarının dəyişiklikləri sizin tempinizə təsir etmir.
+
+Sükut zamanı dinamik yuxu rejiminə keçirsə və ilk metronom səsi eşidilmirsə, indi metronom parametrlərində buraxılmış vuruşlara qarşı qorumanı aktivləşdirə bilərsiniz.
+
 ## 1.1.5 (32)
 Mikrofonla tempi müəyyən edərkən son üç saniyənin səs qrafiki göstərilir. Kitabxanada buluda hələ göndərilməmiş dəyişiklikləri görə bilərsiniz. Yeni bələdçi cihazlar arasında sinxronizasiyanı və ziddiyyət olduqda versiyanın seçilməsini izah edir.
 

@@ -1,3 +1,8 @@
+## 1.2.0 (38)
+Para sincronizar o clique, ligue os telemóveis à mesma rede Wi-Fi, ative o Ableton Link e inicie o metrónomo. No modo habitual, qualquer pessoa pode alterar o andamento. No novo modo, pode definir o andamento para os outros músicos e ignorar as alterações que eles fizerem.
+
+Se a coluna entra em repouso quando fica sem sinal e corta o primeiro clique, já pode ativar uma proteção nas definições do metrónomo.
+
 ## 1.1.5 (32)
 Ao detetar o andamento com o microfone, um gráfico mostra agora os últimos três segundos de som.
 Na biblioteca, pode ver quais as alterações neste dispositivo que ainda não foram enviadas para a nuvem.

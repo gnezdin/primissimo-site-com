@@ -1,3 +1,8 @@
+## 1.2.0 (38)
+To sync the click, connect the phones to the same Wi-Fi network, turn on Ableton Link and start the metronome. In the usual mode, anyone can change the tempo. In the new mode, you can set the tempo for everyone while ignoring their tempo changes.
+
+If your speaker goes to sleep during silence and misses the first click, you can now turn on protection against missed clicks in the metronome settings.
+
 ## 1.1.5 (32)
 When you find the tempo with the microphone, a graph now shows the last three seconds of sound.
 In the library, you can see which edits on this device haven’t been sent to the cloud yet.

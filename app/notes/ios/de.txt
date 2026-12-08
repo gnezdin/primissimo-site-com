@@ -1,3 +1,8 @@
+## 1.2.0 (38)
+Primissimo unterstützt jetzt die Technologie von Ableton, damit die ganze Band mit synchronem Klick spielen kann. Für einen synchronen Klick alle Handys mit demselben WLAN verbinden, Ableton Link einschalten und das Metronom starten. Wie gewohnt können alle das Tempo ändern. Im neuen Modus gibst du das Tempo für die anderen vor, während ihre Tempoänderungen bei dir ignoriert werden.
+
+Wenn dein Lautsprecher bei Stille in den Ruhezustand wechselt und den ersten Klick verschluckt, kannst du jetzt in den Metronomeinstellungen einen Schutz dagegen aktivieren.
+
 ## 1.1.5 (32)
 Bei der Tempoermittlung über das Mikrofon zeigt eine Kurve jetzt die letzten drei Sekunden des Audiosignals.
 In der Bibliothek sehen Sie, welche Änderungen auf diesem Gerät noch nicht in die Cloud übertragen wurden.

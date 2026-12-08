@@ -1,3 +1,8 @@
+## 1.2.0 (38)
+Za uskladitev klika povežite telefone z istim omrežjem Wi-Fi, vklopite Ableton Link in zaženite metronom. V običajnem načinu lahko tempo spreminja vsak. V novem načinu lahko drugim določate tempo, ne da bi njihove spremembe tempa vplivale na vašega.
+
+Če zvočnik brez signala preide v stanje pripravljenosti in izpusti prvi klik, lahko zdaj v nastavitvah metronoma vklopite zaščito pred takimi izpadi.
+
 ## 1.1.5 (32)
 Pri zaznavanju tempa z mikrofonom graf zdaj prikazuje zadnje tri sekunde zvoka.
 V knjižnici lahko vidite, katere spremembe v tej napravi še niso bile poslane v oblak.

@@ -1,3 +1,8 @@
+## 1.2.0 (38)
+Primissimo understøtter nu Abletons teknologi, så hele bandet kan spille til et synkroniseret klik. Forbind enhederne til samme lokale netværk, slå Ableton Link til, og start metronomen for at synkronisere klikket. I den normale tilstand kan alle ændre tempoet. I den nye tilstand kan du styre de andres tempo, uden at deres tempoændringer påvirker dit.
+
+Hvis din højttaler går i dvale uden signal og springer det første klik over, kan du nu slå beskyttelse mod det til i metronomens indstillinger.
+
 ## 1.1.5 (32)
 Når du finder tempoet med mikrofonen, viser en graf nu de seneste tre sekunders lyd.
 I biblioteket kan du se, hvilke ændringer på denne enhed der endnu ikke er sendt til skyen.

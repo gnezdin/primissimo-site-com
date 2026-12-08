@@ -1,3 +1,8 @@
+## 1.2.0 (38)
+Grâce à la technologie d’Ableton, Primissimo permet désormais de synchroniser le clic des musiciens du groupe. Pour synchroniser le clic, connectez les téléphones au même réseau Wi-Fi, activez Ableton Link et lancez le métronome. En mode habituel, chacun peut changer le tempo. Le nouveau mode vous permet de fixer le tempo des autres tout en ignorant leurs changements de tempo.
+
+Si votre enceinte se met en veille en l’absence de signal et saute le premier clic, vous pouvez désormais activer une protection dans les réglages du métronome.
+
 ## 1.1.5 (32)
 Lors de la détection du tempo au micro, un graphique affiche désormais les trois dernières secondes de son.
 Dans la bibliothèque, vous pouvez voir quelles modifications de cet appareil n’ont pas encore été envoyées vers le cloud.

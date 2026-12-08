@@ -1,3 +1,8 @@
+## 1.2.0 (38)
+Primissimo sada podržava Abletonovu tehnologiju za sinkronizaciju klika među članovima benda. Za sinkronizaciju klika povežite uređaje s istom lokalnom mrežom, uključite Ableton Link i pokrenite metronom. U uobičajenom načinu rada svatko može mijenjati tempo. U novom načinu rada možete zadavati tempo ostalima i zanemariti njihove promjene tempa.
+
+Ako zvučnik prijeđe u stanje mirovanja kad nema signala pa preskoči prvi klik, u postavkama metronoma sada možete uključiti zaštitu od takvih prekida.
+
 ## 1.1.5 (32)
 Pri određivanju tempa mikrofonom graf sada prikazuje posljednje tri sekunde zvuka.
 U biblioteci možete vidjeti koje izmjene s ovog uređaja još nisu poslane u oblak.

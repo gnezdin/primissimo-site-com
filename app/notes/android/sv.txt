@@ -1,3 +1,8 @@
+## 1.2.0 (38)
+Synka klicket genom att ansluta telefonerna till samma wifi, slå på Ableton Link och starta metronomen. I det vanliga läget kan alla ändra tempot. I det nya läget kan du styra de andras tempo utan att deras tempoändringar påverkar ditt.
+
+Om högtalaren går i viloläge när den inte får någon signal och det första klicket försvinner kan du nu slå på ett skydd mot det i metronomens inställningar.
+
 ## 1.1.5 (32)
 När du mäter tempot med mikrofonen visar en graf nu de senaste tre sekundernas ljud.
 I biblioteket ser du vilka ändringar på den här enheten som ännu inte har skickats till molnet.

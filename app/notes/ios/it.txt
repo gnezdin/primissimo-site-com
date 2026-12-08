@@ -1,3 +1,8 @@
+## 1.2.0 (38)
+Primissimo ora supporta la tecnologia di Ableton per sincronizzare il clic tra i musicisti del gruppo. Per sincronizzare il clic, collega i telefoni alla stessa rete Wi-Fi, attiva Ableton Link e avvia il metronomo. Nella modalità abituale tutti possono cambiare il tempo. Con la nuova modalità puoi impostare il tempo per gli altri ignorando le loro variazioni.
+
+Se la cassa entra in standby in assenza di segnale e salta il primo clic, ora puoi attivare una protezione nelle impostazioni del metronomo.
+
 ## 1.1.5 (32)
 Quando rilevi il tempo con il microfono, un grafico mostra gli ultimi tre secondi di audio.
 Nella libreria puoi vedere quali modifiche apportate su questo dispositivo non sono ancora state inviate al cloud.

@@ -1,3 +1,8 @@
+## 1.2.0 (38)
+Để đồng bộ tiếng gõ, hãy kết nối các điện thoại với cùng một mạng Wi-Fi, bật Ableton Link rồi khởi động máy đếm nhịp. Ở chế độ thông thường, ai cũng có thể đổi tempo. Với chế độ mới, bạn có thể đặt tempo cho mọi người mà không bị ảnh hưởng khi họ đổi tempo.
+
+Nếu loa chuyển sang chế độ ngủ khi không có tín hiệu khiến bạn không nghe được tiếng gõ đầu tiên, giờ đây bạn có thể bật tính năng bảo vệ trong phần cài đặt máy đếm nhịp.
+
 ## 1.1.5 (32)
 Khi dò nhịp độ bằng micrô, biểu đồ giờ đây hiển thị âm thanh của ba giây gần nhất.
 Trong thư viện, bạn có thể xem những chỉnh sửa trên thiết bị này chưa được gửi lên đám mây.
